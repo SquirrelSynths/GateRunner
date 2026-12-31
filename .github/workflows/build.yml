@@ -17,13 +17,22 @@ jobs:
           install: >-
             mingw-w64-x86_64-gcc
             mingw-w64-x86_64-make
+            curl
             unzip
             zstd
             tar
-      - name: Download Rack SDK
+            zip
+      - name: Download Rack SDK (Unix)
+        if: runner.os != 'Windows'
         shell: bash
         run: |
-          curl -L -o sdk.zip https://vcvrack.com/downloads/Rack-SDK-2.6.6-${{ runner.os == 'Windows' && 'win-x64' || runner.os == 'macOS' && 'mac-x64' || 'lin-x64' }}.zip
+          curl -L -o sdk.zip https://vcvrack.com/downloads/Rack-SDK-2.6.6-${{ runner.os == 'macOS' && 'mac-x64' || 'lin-x64' }}.zip
+          unzip sdk.zip
+      - name: Download Rack SDK (Windows)
+        if: runner.os == 'Windows'
+        shell: msys2 {0}
+        run: |
+          curl -L -o sdk.zip https://vcvrack.com/downloads/Rack-SDK-2.6.6-win-x64.zip
           unzip sdk.zip
       - name: Build (Unix)
         if: runner.os != 'Windows'
