@@ -1,0 +1,22 @@
+name: Build VCV plugin
+on: [push, workflow_dispatch]
+jobs:
+  build:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download Rack SDK
+        shell: bash
+        run: |
+          curl -L -o sdk.zip https://vcvrack.com/downloads/Rack-SDK-2.6.6-${{ runner.os == 'Windows' && 'win-x64' || runner.os == 'macOS' && 'mac-x64' || 'lin-x64' }}.zip
+          unzip sdk.zip
+      - name: Build
+        shell: bash
+        run: RACK_DIR=$PWD/Rack-SDK make dist
+      - uses: actions/upload-artifact@v4
+        with:
+          name: gaterunner-${{ matrix.os }}
+          path: dist/*.vcvplugin
