@@ -20,6 +20,7 @@ jobs:
             unzip
             zstd
             tar
+            mingw-w64-x86_64-jq
       - name: Download Rack SDK (Unix)
         if: runner.os != 'Windows'
         shell: bash
