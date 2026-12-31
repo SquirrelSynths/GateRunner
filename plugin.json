@@ -111,9 +111,54 @@
         "Visual",
         "Utility"
       ]
+    },
+    {
+      "slug": "ChaosRunner",
+      "name": "ChaosRunner",
+      "description": "Lorenz attractor chaos CV: X/Y/Z outputs and orbit gate",
+      "tags": [
+        "Random",
+        "CV Generator"
+      ]
+    },
+    {
+      "slug": "AcornRunner",
+      "name": "AcornRunner",
+      "description": "Granulator: scatter audio into acorn-sized grains, freeze the stash",
+      "tags": [
+        "Effect",
+        "Granular"
+      ]
+    },
+    {
+      "slug": "FenceRunner",
+      "name": "FenceRunner",
+      "description": "Arpeggiator scampering up/down/random along the fence",
+      "tags": [
+        "Sequencer",
+        "Arpeggiator"
+      ]
+    },
+    {
+      "slug": "PurrRunner",
+      "name": "PurrRunner",
+      "description": "Cat purr oscillator: throaty 25Hz amplitude pulse over warm harmonics",
+      "tags": [
+        "Oscillator"
+      ]
+    },
+    {
+      "slug": "BurrowRunner",
+      "name": "BurrowRunner",
+      "description": "Echo burrow: feedback delay smeared into stereo reverb air",
+      "tags": [
+        "Effect",
+        "Delay",
+        "Reverb"
+      ]
     }
   ],
   "name": "SquirrelSynths",
   "slug": "SquirrelSynths",
-  "version": "2.3.0"
+  "version": "2.4.0"
 }

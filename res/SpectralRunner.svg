@@ -1,38 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="360" height="380" viewBox="0 0 360 380">
-<defs><linearGradient id="sky" x1="0" y1="0" x2="1" y2="0"><stop offset="0.0" stop-color="#2b2235"/><stop offset="0.25" stop-color="#262034"/><stop offset="0.5" stop-color="#201e32"/><stop offset="0.75" stop-color="#1a1c30"/><stop offset="1.0" stop-color="#141a2e"/></linearGradient><linearGradient id="shade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#101013" stop-opacity="0.52"/><stop offset="0.55" stop-color="#101013" stop-opacity="0.68"/><stop offset="1" stop-color="#101013" stop-opacity="0.86"/></linearGradient><radialGradient id="sunglow"><stop offset="0" stop-color="#ff8c1a" stop-opacity="0.55"/><stop offset="1" stop-color="#ff8c1a" stop-opacity="0"/></radialGradient></defs>
+<defs><linearGradient id="sky" x1="0" y1="0" x2="1" y2="0"><stop offset="0.0" stop-color="#80412e"/><stop offset="0.25" stop-color="#763d31"/><stop offset="0.5" stop-color="#6b3934"/><stop offset="0.75" stop-color="#613538"/><stop offset="1.0" stop-color="#57313b"/></linearGradient><linearGradient id="shade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#101013" stop-opacity="0.52"/><stop offset="0.55" stop-color="#101013" stop-opacity="0.68"/><stop offset="1" stop-color="#101013" stop-opacity="0.86"/></linearGradient><radialGradient id="sunglow"><stop offset="0" stop-color="#ff8c1a" stop-opacity="0.55"/><stop offset="1" stop-color="#ff8c1a" stop-opacity="0"/></radialGradient></defs>
 <rect width="360" height="380" fill="url(#sky)"/>
-<circle cx="-2" cy="29" r="1.2" fill="#fff3e0" opacity="0.75"/>
-<circle cx="-5" cy="54" r="1.2" fill="#fff3e0" opacity="0.75"/>
 <circle cx="-8" cy="79" r="1.2" fill="#fff3e0" opacity="0.75"/>
-<circle cx="-5" cy="112" r="1.2" fill="#fff3e0" opacity="0.75"/>
-<circle cx="35" cy="29" r="1.2" fill="#fff3e0" opacity="0.75"/>
-<circle cx="35" cy="115" r="1.2" fill="#fff3e0" opacity="0.75"/>
-<circle cx="70" cy="27" r="1.2" fill="#fff3e0" opacity="0.75"/>
 <circle cx="65" cy="78" r="1.2" fill="#fff3e0" opacity="0.75"/>
 <circle cx="106" cy="24" r="1.2" fill="#fff3e0" opacity="0.75"/>
-<circle cx="111" cy="106" r="1.2" fill="#fff3e0" opacity="0.75"/>
-<circle cx="148" cy="77" r="1.2" fill="#fff3e0" opacity="0.75"/>
 <circle cx="142" cy="111" r="1.2" fill="#fff3e0" opacity="0.75"/>
 <circle cx="176" cy="106" r="1.2" fill="#fff3e0" opacity="0.75"/>
 <circle cx="179" cy="139" r="1.2" fill="#fff3e0" opacity="0.75"/>
-<circle cx="219" cy="27" r="1.2" fill="#fff3e0" opacity="0.75"/>
 <circle cx="213" cy="78" r="1.2" fill="#fff3e0" opacity="0.75"/>
-<circle cx="257" cy="58" r="1.2" fill="#fff3e0" opacity="0.75"/>
-<circle cx="261" cy="137" r="1.2" fill="#fff3e0" opacity="0.75"/>
-<circle cx="295" cy="59" r="1.2" fill="#fff3e0" opacity="0.75"/>
-<circle cx="295" cy="88" r="1.2" fill="#fff3e0" opacity="0.75"/>
-<circle cx="294" cy="116" r="1.2" fill="#fff3e0" opacity="0.75"/>
 <circle cx="291" cy="140" r="1.2" fill="#fff3e0" opacity="0.75"/>
 <circle cx="327" cy="53" r="1.2" fill="#fff3e0" opacity="0.75"/>
-<circle cx="329" cy="85" r="1.2" fill="#fff3e0" opacity="0.75"/>
-<circle cx="368" cy="29" r="1.2" fill="#fff3e0" opacity="0.75"/>
 <circle cx="362" cy="50" r="1.2" fill="#fff3e0" opacity="0.75"/>
-<circle cx="369" cy="89" r="1.2" fill="#fff3e0" opacity="0.75"/>
-<circle cx="368" cy="145" r="1.2" fill="#fff3e0" opacity="0.75"/>
 <polygon points="-30,86.9 0,86.7 30,86.9 60,87.3 90,87.9 120,88.4 150,88.8 180,89.0 210,88.8 240,88.2 270,87.2 300,85.8 330,84.2 360,82.5 390,80.7 390,380 -30,380" fill="#141017" opacity="0.30"/>
 <rect width="360" height="380" fill="url(#shade)"/>
-<g fill="#100c09"><rect x="309" y="150" width="11" height="202" rx="4"/><circle cx="314" cy="105" r="58"/><circle cx="272" cy="132" r="40"/><circle cx="356" cy="132" r="40"/></g>
-<g fill="none" stroke="#ff8c1a" stroke-width="1.4" opacity="0.35"><circle cx="314" cy="105" r="58"/></g>
 <rect x="0" y="352" width="360" height="28" fill="#17120e" opacity="0.94"/>
 <line x1="0" y1="356" x2="360" y2="356" stroke="#ffba08" stroke-width="2" opacity="0.7"/>
 <line x1="0" y1="366" x2="360" y2="366" stroke="#ffba08" stroke-width="2" opacity="0.7"/>

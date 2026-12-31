@@ -1,18 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="240" height="380" viewBox="0 0 240 380">
-<defs><linearGradient id="sky" x1="0" y1="0" x2="1" y2="0"><stop offset="0.0" stop-color="#84422d"/><stop offset="0.25" stop-color="#7a3e30"/><stop offset="0.5" stop-color="#713b33"/><stop offset="0.75" stop-color="#683736"/><stop offset="1.0" stop-color="#5e3439"/></linearGradient><linearGradient id="shade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#101013" stop-opacity="0.52"/><stop offset="0.55" stop-color="#101013" stop-opacity="0.68"/><stop offset="1" stop-color="#101013" stop-opacity="0.86"/></linearGradient><radialGradient id="sunglow"><stop offset="0" stop-color="#ff8c1a" stop-opacity="0.55"/><stop offset="1" stop-color="#ff8c1a" stop-opacity="0"/></radialGradient></defs>
+<defs><linearGradient id="sky" x1="0" y1="0" x2="1" y2="0"><stop offset="0.0" stop-color="#9b4925"/><stop offset="0.25" stop-color="#9e4b24"/><stop offset="0.5" stop-color="#a24d23"/><stop offset="0.75" stop-color="#a64e22"/><stop offset="1.0" stop-color="#a95021"/></linearGradient><linearGradient id="shade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#101013" stop-opacity="0.52"/><stop offset="0.55" stop-color="#101013" stop-opacity="0.68"/><stop offset="1" stop-color="#101013" stop-opacity="0.86"/></linearGradient><radialGradient id="sunglow"><stop offset="0" stop-color="#ff8c1a" stop-opacity="0.55"/><stop offset="1" stop-color="#ff8c1a" stop-opacity="0"/></radialGradient></defs>
 <rect width="240" height="380" fill="url(#sky)"/>
-<circle cx="-19" cy="21" r="1.2" fill="#fff3e0" opacity="0.75"/>
-<circle cx="-17" cy="81" r="1.2" fill="#fff3e0" opacity="0.75"/>
-<circle cx="-19" cy="137" r="1.2" fill="#fff3e0" opacity="0.75"/>
-<circle cx="17" cy="78" r="1.2" fill="#fff3e0" opacity="0.75"/>
-<circle cx="20" cy="110" r="1.2" fill="#fff3e0" opacity="0.75"/>
-<circle cx="19" cy="138" r="1.2" fill="#fff3e0" opacity="0.75"/>
-<circle cx="54" cy="20" r="1.2" fill="#fff3e0" opacity="0.75"/>
-<circle cx="54" cy="106" r="1.2" fill="#fff3e0" opacity="0.75"/>
-<circle cx="91" cy="106" r="1.2" fill="#fff3e0" opacity="0.75"/>
-<circle cx="128" cy="78" r="1.2" fill="#fff3e0" opacity="0.75"/>
-<circle cx="205" cy="23" r="1.2" fill="#fff3e0" opacity="0.75"/>
-<circle cx="240" cy="50" r="1.2" fill="#fff3e0" opacity="0.75"/>
 <circle cx="275" cy="47" r="1.2" fill="#fff3e0" opacity="0.75"/>
 <circle cx="276" cy="136" r="1.2" fill="#fff3e0" opacity="0.75"/>
 <polygon points="-30,98.9 0,98.3 30,97.6 60,97.0 90,96.6 120,96.4 150,96.7 180,97.3 210,98.3 240,99.5 270,101.0 270,380 -30,380" fill="#141017" opacity="0.30"/>

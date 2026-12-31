@@ -336,3 +336,69 @@ Power and certification:
 - https://startupmolding.com/what-is-fcc-part-15/
 
 *All web prices read 31 Dec 2026 from the sources above; factory quotes with final Gerber/BOM/CPL files are the only binding numbers. Cost model assumptions are stated in §6 and should be re-run at quote time, especially tariff and freight lines.*
+
+---
+
+## 11. Addendum (Dec 31, 2026): soldering some yourself, and ordering just one
+
+### Can you order just ONE module?
+
+Short answer: **not assembled, not really — but a 2-board assembled order is
+the practical "one module"** (one to keep, one spare/second prototype).
+
+| Route | Minimum | Approx. cost for a GateRunner-class board | Notes |
+|---|---|---|---|
+| JLCPCB Economic PCBA | **2 assembled** (5 bare PCBs made) | Setup $8.18 + stencil $1.53 + $3.07 per unique Extended part + $0.0016/joint + parts/boards/shipping. Realistic all-in for 2 simple boards: **~$60–110 total** depending on Extended-part count | Cheapest assembled route; design to Basic/Preferred parts to avoid feeder fees |
+| PCBWay assembly | Assembly advertised from $29 for 1–20 pcs; bare boards min 5 | **~$90–140** for a tiny run, quote-based | Will quote 1 assembled in principle, but fixed fees make 1 vs 5 nearly the same money |
+| Aisler (EU) | Bare boards in sets of 3; assembly available | Assembly estimates ~€130+ for small runs | EU-based; shipping/VAT make it poor value from Louisiana |
+| OSH Park (US) | 3 bare boards, $5/sq in for the set, free shipping | GateRunner-size (~8HP, ~3 sq in) ≈ **$15–20 for 3 bare boards**, no assembly | Bare only — you solder everything |
+| JLCPCB bare PCBs | 5 boards | **$2–5 + shipping** for 5 | Bare only — you solder everything |
+
+So: a literal single assembled unit exists only as a quote-based PCBWay-style
+order and costs about the same as 2–5. The sweet spot for "just one to try"
+is **JLCPCB Economic PCBA ×2** — you get a spare for the price of the fixed
+fees you'd pay anyway. Fixed fees (setup, stencil, feeder loading) are paid
+once per order whether it's 2 boards or 50, which is why per-unit cost
+collapses with quantity.
+
+### What if you solder some of it yourself (big components only)?
+
+Three tiers, using the §6 GateRunner model (landed $30–38 @10, $21–27 @50,
+$17–23 @100 fully assembled):
+
+1. **Full assembly (current plan):** factory solders everything incl.
+   through-hole jacks/pots (hand-soldering labor is only ~$3.50/order at
+   JLCPCB). Your time ~8–15 min/unit. No iron touched.
+2. **Hybrid — factory SMT, you do big through-hole:** design so the MCU and
+   small passives are factory-placed SMD, and only jacks, pots, buttons,
+   power header (big pads, 2.54mm+ pitch, nothing tiny) are left for you.
+   Savings are small: you avoid maybe **$1–4/unit** of factory hand-solder/
+   placement and can source jacks/pots domestically — but you add
+   **20–40 min/unit** of seated soldering, plus defect/rework risk on the
+   most mechanically stressed joints. At qty 10 that's ~$10–40 saved for
+   3–7 hours of iron work. Poor trade unless you enjoy it.
+3. **All DIY through-hole:** bare PCBs ($2–5/5 from JLCPCB, or ~$15–20/3
+   from OSH Park) + a through-hole-only redesign (DIP/large-pad parts,
+   no SMD at all). Parts bought retail in small qty cost *more* per unit
+   than LCSC factory pricing, so landed cost at qty 10 is roughly
+   **$18–28/unit** — a real saving of ~$8–12/unit vs full assembly at
+   qty 10, shrinking to ~nothing at qty 50+ where factory pricing wins.
+   Cost: **45–90 min/unit** soldering, bigger board (through-hole is
+   bulky — likely 10–12HP instead of 8HP), and every joint is your
+   workmanship to warranty.
+
+**Verdict:** soldering saves meaningful money only in the all-DIY tier at
+tiny quantities, and it buys that saving with an hour of iron time per unit
+and a bigger, less sellable module. The hybrid tier saves almost nothing —
+factory hand-soldering of through-hole parts is already nearly free
+(~$3.50/order). Recommendation stands: **full assembly, order 2 first**
+(~$60–110 all-in) as the "one module" test, then 10, then 50. If the itch
+to solder is recreational rather than financial, a through-hole DIY kit
+version later is a legitimate second product (kits sell in eurorack), not a
+cost-cutting measure.
+
+Sources (read Dec 31, 2026):
+- https://jlcpcb.com/solutions/pcb-prototype-assembly (MOQ 2, setup/stencil/joint/hand-solder fees)
+- https://jlcpcb.com/blog/reduce-pcb-assembly-cost-prototype (fixed-fee behaviour, feeder loading)
+- https://aresbinary.com/blog/best-prototype-pcb-manufacturers/ (PCBWay $29 assembly 1–20pcs, OSH Park $5/sq in ×3, Aisler sets of 3)
+- https://circuitwish.com/pcb-prototype-service.html (minimums compared)

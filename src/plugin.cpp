@@ -14,4 +14,9 @@ void init(Plugin* p) {
     p->addModel(modelTalkRunner);
     p->addModel(modelMixRunner);
     p->addModel(modelSpectralRunner);
+    p->addModel(modelChaosRunner);
+    p->addModel(modelAcornRunner);
+    p->addModel(modelFenceRunner);
+    p->addModel(modelPurrRunner);
+    p->addModel(modelBurrowRunner);
 }

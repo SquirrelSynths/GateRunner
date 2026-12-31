@@ -23,3 +23,8 @@ inline void addScrews(ModuleWidget* w) {
     w->addChild(createWidget<ScrewSilver>(Vec(RACK_GRID_WIDTH, RACK_GRID_HEIGHT - RACK_GRID_WIDTH)));
     w->addChild(createWidget<ScrewSilver>(Vec(w->box.size.x - 2 * RACK_GRID_WIDTH, RACK_GRID_HEIGHT - RACK_GRID_WIDTH)));
 }
+extern Model* modelChaosRunner;
+extern Model* modelAcornRunner;
+extern Model* modelFenceRunner;
+extern Model* modelPurrRunner;
+extern Model* modelBurrowRunner;

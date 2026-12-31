@@ -33,6 +33,8 @@ SCENE_ORDER = [
     ("QuantRunner", 12), ("ToneRunner", 18), ("SampleRunner", 18),
     ("StutterRunner", 18), ("LoopRunner", 16), ("TalkRunner", 20),
     ("MixRunner", 16), ("EQRunner", 40), ("SpectralRunner", 24),
+    ("ChaosRunner", 16), ("AcornRunner", 18), ("FenceRunner", 16),
+    ("PurrRunner", 16), ("BurrowRunner", 18),
 ]
 OFFSETS = {}
 _x = 0
@@ -59,8 +61,8 @@ SUN_X, SUN_Y, SUN_R = 1450, 352, 118      # low sun, behind StutterRunner
 MOON_X, MOON_Y = 2900, 62                 # moon over EQRunner's right end
 FENCE_TOP, RAIL1, RAIL2 = 348, 356, 366   # shared fence geometry
 # Squirrel leaps centred on these seams (global x), plus start/end poses.
-SQUIRRELS = [150, 420, 780, 1320, 1830, 2370, 3150]
-ACORNS = [300, 700, 1150, 1650, 2050, 2600, 3000]
+SQUIRRELS = [150, 420, 780, 1320, 1830, 2370, 3150, 3600, 4050, 4450]
+ACORNS = [300, 700, 1150, 1650, 2050, 2600, 3000, 3450, 3900, 4300, 4550]
 
 def squirrel_shape():
     """Theme-B squirrel silhouette in a 100x104 box, feet near y=100."""
@@ -283,5 +285,32 @@ extra = [f'<rect x="14" y="56" width="332" height="205" rx="6" fill="#0d0d12" '
          f'text-anchor="middle">FFT SPECTRUM + WATERFALL</text>']
 panel("SpectralRunner", 24, "SPECTRALRUNNER",
       "FFT SPECTRUM + WATERFALL  -  DRAG RIGHT EDGE TO RESIZE", labels, extra=extra)
+
+
+# --- Wild batch v2.4.0, appended after SpectralRunner (set it to 24HP
+# for exact scene continuity). Scene continues into deep night.
+labels=[L(45,116,"RATE",9),L(120,116,"CHAOS",9),L(195,116,"SCALE",9),
+ L(70,206,"RESET",9),L(170,206,"RATE CV",9),
+ L(35,302,"X CV",9),L(90,302,"Y CV",9),L(150,302,"Z CV",9),L(205,302,"GATE",9)]
+panel("ChaosRunner",16,"CHAOSRUNNER","LORENZ ATTRACTOR CHAOS CV",labels)
+
+labels=[L(50,116,"SIZE",9),L(135,116,"DENSITY",9),L(220,116,"PITCH",9),
+ L(50,206,"SCATTER",9),L(135,206,"MIX",9),L(220,206,"FREEZE",9),
+ L(45,302,"IN",9),L(115,302,"CLOCK",9),L(185,302,"OUT",9),L(240,302,"GRAIN GT",8)]
+panel("AcornRunner",18,"ACORNRUNNER","GRANULATOR - STASH OF GRAINS",labels)
+
+labels=[L(45,116,"PATTERN",9),L(120,116,"OCTAVES",9),L(195,116,"SCALE",9),
+ L(70,206,"GATE LEN",9),L(45,262,"UP/DN/UD/SCAMPER",7),
+ L(35,302,"CLOCK",8),L(85,302,"ROOT",8),L(135,302,"RESET",8),L(185,302,"CV OUT",8),L(220,302,"GATE",8)]
+panel("FenceRunner",16,"FENCERUNNER","ARPEGGIATOR ALONG THE FENCE",labels)
+
+labels=[L(45,116,"PITCH",9),L(120,116,"PURR RATE",9),L(195,116,"DEPTH",9),
+ L(70,206,"TONE",9),L(170,206,"LEVEL",9),
+ L(45,302,"V/OCT",9),L(105,302,"GATE",9),L(165,302,"PURR OUT",9),L(215,302,"SUB",9)]
+panel("PurrRunner",16,"PURRRUNNER","CAT PURR OSCILLATOR",labels)
+
+labels=[L(50,116,"DEPTH/TIME",9),L(135,116,"FEEDBACK",9),L(220,116,"EARTH DAMP",9),
+ L(135,206,"MIX",9),L(50,302,"IN",9),L(115,302,"TIME CV",9),L(185,302,"OUT L",9),L(240,302,"OUT R",9)]
+panel("BurrowRunner",18,"BURROWRUNNER","ECHO BURROW DELAY + REVERB",labels)
 
 print("scene total", TOTAL_W, "px =", TOTAL_W // 15, "HP")

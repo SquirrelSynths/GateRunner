@@ -93,3 +93,24 @@ Build: Rack SDK 2.6.6, GitHub Actions Windows + Linux (macOS disabled
 Dec 31, 2026, re-add later). Local: `RACK_DIR=<sdk> make dist`.
 MetaModule compatibility is a design requirement (light DSP, standard
 controls); separate MetaModule SDK build target still to be added.
+
+## New in v2.4.0 — the wild batch
+
+**ChaosRunner** — 16HP Lorenz attractor. RATE/CHAOS/SCALE, X/Y/Z CV out
+plus a gate that flips each time the orbit crosses to the other wing.
+**AcornRunner** — 18HP granulator. SIZE/DENSITY/PITCH/SCATTER/MIX,
+FREEZE the stash, clockable grain spawning, grain gate out.
+**FenceRunner** — 16HP arpeggiator. Up/down/up-down/scamper patterns,
+1-3 octaves, major/minor/pentatonic, root CV in, note CV + gate out.
+**PurrRunner** — 16HP cat purr oscillator. Warm harmonics under a throaty
+~25 Hz amplitude pulse; PITCH/PURR RATE/DEPTH/TONE/LEVEL, V/Oct, gate,
+purr + sub outs.
+**BurrowRunner** — 18HP echo burrow. Feedback delay with earth-damp
+lowpass and allpass diffusion into stereo outs; DEPTH/TIME, FEEDBACK,
+DAMP, MIX, time CV.
+
+Scene order extends after SpectralRunner (leave Spectral at its 24HP
+default for exact continuity; 306HP total):
+**... -> SpectralRunner -> ChaosRunner -> AcornRunner -> FenceRunner ->
+PurrRunner -> BurrowRunner** — the fence runs on into deep night, home
+tree now at the BurrowRunner end.
