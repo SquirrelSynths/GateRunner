@@ -58,18 +58,18 @@ struct GateRunnerWidget : ModuleWidget {
         addChild(createWidget<ScrewSilver>(Vec(RACK_GRID_WIDTH, RACK_GRID_HEIGHT - RACK_GRID_WIDTH)));
         addChild(createWidget<ScrewSilver>(Vec(box.size.x - 2 * RACK_GRID_WIDTH, RACK_GRID_HEIGHT - RACK_GRID_WIDTH)));
         for (int i = 0; i < 8; i++) {
-            float x = 18.f + (i % 4) * 28.f, y = 60.f + (i / 4) * 55.f;
+            float x = 18.f + (i % 4) * 28.f, y = 185.f + (i / 4) * 42.f;
             addParam(createParamCentered<CKSS>(Vec(x, y), module, GateRunner::STEP_PARAM + i));
             addChild(createLightCentered<MediumLight<GreenLight>>(Vec(x, y - 18.f), module, GateRunner::STEP_LIGHT + i));
         }
-        addParam(createParamCentered<RoundBlackKnob>(Vec(32, 200), module, GateRunner::LENGTH_PARAM));
-        addParam(createParamCentered<RoundBlackKnob>(Vec(74, 200), module, GateRunner::WIDTH_PARAM));
-        addParam(createParamCentered<RoundBlackKnob>(Vec(32, 255), module, GateRunner::SWING_PARAM));
-        addParam(createParamCentered<RoundBlackKnob>(Vec(74, 255), module, GateRunner::PROB_PARAM));
-        addInput(createInputCentered<PJ301MPort>(Vec(32, 320), module, GateRunner::CLOCK_INPUT));
-        addInput(createInputCentered<PJ301MPort>(Vec(74, 320), module, GateRunner::RESET_INPUT));
-        addOutput(createOutputCentered<PJ301MPort>(Vec(32, 355), module, GateRunner::GATE_OUTPUT));
-        addOutput(createOutputCentered<PJ301MPort>(Vec(74, 355), module, GateRunner::STEP_OUTPUT));
+        addParam(createParamCentered<RoundBlackKnob>(Vec(32, 262), module, GateRunner::LENGTH_PARAM));
+        addParam(createParamCentered<RoundBlackKnob>(Vec(74, 262), module, GateRunner::WIDTH_PARAM));
+        addParam(createParamCentered<RoundBlackKnob>(Vec(32, 300), module, GateRunner::SWING_PARAM));
+        addParam(createParamCentered<RoundBlackKnob>(Vec(74, 300), module, GateRunner::PROB_PARAM));
+        addInput(createInputCentered<PJ301MPort>(Vec(20, 338), module, GateRunner::CLOCK_INPUT));
+        addInput(createInputCentered<PJ301MPort>(Vec(48, 338), module, GateRunner::RESET_INPUT));
+        addOutput(createOutputCentered<PJ301MPort>(Vec(76, 338), module, GateRunner::GATE_OUTPUT));
+        addOutput(createOutputCentered<PJ301MPort>(Vec(96, 338), module, GateRunner::STEP_OUTPUT));
     }
 };
 
