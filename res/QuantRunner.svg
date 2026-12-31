@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="380" viewBox="0 0 180 380">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="1" y2="0"><stop offset="0.0" stop-color="#5b333e"/><stop offset="0.25" stop-color="#5d343d"/><stop offset="0.5" stop-color="#60343b"/><stop offset="0.75" stop-color="#62353a"/><stop offset="1.0" stop-color="#653639"/></linearGradient><linearGradient id="shade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#101013" stop-opacity="0.52"/><stop offset="0.55" stop-color="#101013" stop-opacity="0.68"/><stop offset="1" stop-color="#101013" stop-opacity="0.86"/></linearGradient><radialGradient id="sunglow"><stop offset="0" stop-color="#ff8c1a" stop-opacity="0.55"/><stop offset="1" stop-color="#ff8c1a" stop-opacity="0"/></radialGradient></defs>
+<rect width="180" height="380" fill="url(#sky)"/>
+<polygon points="-30,100.6 0,101.8 30,102.9 60,103.8 90,104.4 120,104.6 150,104.2 180,103.4 210,101.9 210,380 -30,380" fill="#141017" opacity="0.30"/>
+<rect width="180" height="380" fill="url(#shade)"/>
+<rect x="0" y="352" width="180" height="28" fill="#17120e" opacity="0.94"/>
+<line x1="0" y1="356" x2="180" y2="356" stroke="#ffba08" stroke-width="2" opacity="0.7"/>
+<line x1="0" y1="366" x2="180" y2="366" stroke="#ffba08" stroke-width="2" opacity="0.7"/>
+<rect x="27.5" y="348" width="5" height="30" rx="2" fill="#ffba08" opacity="0.7"/>
+<rect x="87.5" y="348" width="5" height="30" rx="2" fill="#ffba08" opacity="0.7"/>
+<rect x="147.5" y="348" width="5" height="30" rx="2" fill="#ffba08" opacity="0.7"/>
+<rect x="207.5" y="348" width="5" height="30" rx="2" fill="#ffba08" opacity="0.7"/>
+<path d="M-24 380 l-3 -9 M-21 380 l0 -11 M-18 380 l3 -8" stroke="#ff8c1a" stroke-width="1.3" opacity="0.5" fill="none"/>
+<path d="M23 380 l-3 -9 M26 380 l0 -11 M29 380 l3 -8" stroke="#ff8c1a" stroke-width="1.3" opacity="0.5" fill="none"/>
+<path d="M70 380 l-3 -9 M73 380 l0 -11 M76 380 l3 -8" stroke="#ff8c1a" stroke-width="1.3" opacity="0.5" fill="none"/>
+<path d="M117 380 l-3 -9 M120 380 l0 -11 M123 380 l3 -8" stroke="#ff8c1a" stroke-width="1.3" opacity="0.5" fill="none"/>
+<path d="M164 380 l-3 -9 M167 380 l0 -11 M170 380 l3 -8" stroke="#ff8c1a" stroke-width="1.3" opacity="0.5" fill="none"/>
+<path d="M211 380 l-3 -9 M214 380 l0 -11 M217 380 l3 -8" stroke="#ff8c1a" stroke-width="1.3" opacity="0.5" fill="none"/>
+<g><ellipse cx="100" cy="346" rx="4.5" ry="5.5" fill="#ff8c1a"/><path d="M95 343 a5 4 0 0 1 10 0 Z" fill="#ffba08"/></g>
+<g transform="translate(163.0,326.8) scale(0.34)"><g fill="#140d08" stroke="#ff8c1a" stroke-width="2.2">
+<path d="M38 62 C18 58 10 36 20 20 C28 8 44 8 48 20 C51 29 44 36 38 40 C46 42 50 50 48 58 Z"/>
+<path d="M42 58 C52 48 68 46 78 52 C86 56 86 64 78 66 C64 69 48 66 42 58 Z"/>
+<circle cx="82" cy="50" r="8"/><path d="M78 44 L76 32 L84 40 Z"/><path d="M84 43 L86 31 L90 41 Z"/>
+<path d="M52 65 L42 80 L46 82 L58 69 Z"/><path d="M72 66 L82 80 L86 77 L76 64 Z"/>
+<path d="M58 67 L54 82 L58 83 L64 69 Z"/></g>
+<circle cx="85" cy="48" r="1.8" fill="#ffba08"/></g>
+<line x1="0" y1="1.5" x2="180" y2="1.5" stroke="#ffba08" stroke-width="1.6" opacity="0.55"/>
+<line x1="0" y1="378.5" x2="180" y2="378.5" stroke="#ffba08" stroke-width="1.6" opacity="0.55"/>
+<text x="90.0" y="26" fill="#ffba08" font-family="sans-serif" font-weight="bold" font-size="15" text-anchor="middle" >QUANTRUNNER</text>
+<text x="90.0" y="42" fill="#fff3e0" font-family="sans-serif" font-size="8" text-anchor="middle" >SCALE QUANTIZER</text>
+<text x="45" y="92" fill="#ffba08" font-family="sans-serif" font-weight="bold" font-size="9" text-anchor="middle" >CV IN</text>
+<text x="125" y="92" fill="#ffba08" font-family="sans-serif" font-weight="bold" font-size="9" text-anchor="middle" >TRIG IN</text>
+<text x="45" y="172" fill="#ffba08" font-family="sans-serif" font-weight="bold" font-size="9" text-anchor="middle" >SCALE</text>
+<text x="125" y="172" fill="#ffba08" font-family="sans-serif" font-weight="bold" font-size="9" text-anchor="middle" >ROOT</text>
+<text x="45" y="302" fill="#ffba08" font-family="sans-serif" font-weight="bold" font-size="9" text-anchor="middle" >CV OUT</text>
+<text x="125" y="302" fill="#ffba08" font-family="sans-serif" font-weight="bold" font-size="9" text-anchor="middle" >TRIG OUT</text>
+<text x="24" y="280" fill="#fff3e0" font-family="sans-serif" font-size="6" text-anchor="middle">C</text>
+<text x="36" y="280" fill="#fff3e0" font-family="sans-serif" font-size="6" text-anchor="middle">C#</text>
+<text x="48" y="280" fill="#fff3e0" font-family="sans-serif" font-size="6" text-anchor="middle">D</text>
+<text x="60" y="280" fill="#fff3e0" font-family="sans-serif" font-size="6" text-anchor="middle">D#</text>
+<text x="72" y="280" fill="#fff3e0" font-family="sans-serif" font-size="6" text-anchor="middle">E</text>
+<text x="84" y="280" fill="#fff3e0" font-family="sans-serif" font-size="6" text-anchor="middle">F</text>
+<text x="96" y="280" fill="#fff3e0" font-family="sans-serif" font-size="6" text-anchor="middle">F#</text>
+<text x="108" y="280" fill="#fff3e0" font-family="sans-serif" font-size="6" text-anchor="middle">G</text>
+<text x="120" y="280" fill="#fff3e0" font-family="sans-serif" font-size="6" text-anchor="middle">G#</text>
+<text x="132" y="280" fill="#fff3e0" font-family="sans-serif" font-size="6" text-anchor="middle">A</text>
+<text x="144" y="280" fill="#fff3e0" font-family="sans-serif" font-size="6" text-anchor="middle">A#</text>
+<text x="156" y="280" fill="#fff3e0" font-family="sans-serif" font-size="6" text-anchor="middle">B</text>
+<text x="90.0" y="374" fill="#ffba08" font-family="sans-serif" font-weight="bold" font-size="10" text-anchor="middle" >SquirrelSynths</text>
+</svg>

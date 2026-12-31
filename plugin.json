@@ -1,1 +1,119 @@
-{"slug":"SquirrelSynths","name":"SquirrelSynths","version":"2.0.0","license":"proprietary","brand":"SquirrelSynths","author":"SquirrelSynths","authorEmail":"cavesystemsconsulting@gmail.com","modules":[{"slug":"GateRunner","name":"GateRunner","description":"8-step gate sequencer with swing and probability","tags":["Sequencer","Clock modulator"]}]}
+{
+  "author": "SquirrelSynths",
+  "authorEmail": "cavesystemsconsulting@gmail.com",
+  "brand": "SquirrelSynths",
+  "license": "proprietary",
+  "modules": [
+    {
+      "slug": "GateRunner",
+      "name": "GateRunner",
+      "description": "8-step gate sequencer with swing and probability",
+      "tags": [
+        "Sequencer",
+        "Clock modulator"
+      ]
+    },
+    {
+      "slug": "LoopRunner",
+      "name": "LoopRunner",
+      "description": "Variable-length looper with overdub and clock-quantized record",
+      "tags": [
+        "Looper",
+        "Effect"
+      ]
+    },
+    {
+      "slug": "StutterRunner",
+      "name": "StutterRunner",
+      "description": "4-channel stutter effect, each channel individually controllable",
+      "tags": [
+        "Effect",
+        "Clock modulator"
+      ]
+    },
+    {
+      "slug": "SampleRunner",
+      "name": "SampleRunner",
+      "description": "4-channel WAV sample player (right-click to load)",
+      "tags": [
+        "Sampler",
+        "Drum"
+      ]
+    },
+    {
+      "slug": "EQRunner",
+      "name": "EQRunner",
+      "description": "40-band stereo graphic EQ, 20 Hz to 20 kHz, +/-12 dB per band",
+      "tags": [
+        "Equalizer",
+        "Effect"
+      ]
+    },
+    {
+      "slug": "ToneRunner",
+      "name": "ToneRunner",
+      "description": "Sine/tone generator with big frequency knob and animated LED frequency display",
+      "tags": [
+        "Oscillator",
+        "Utility"
+      ]
+    },
+    {
+      "slug": "ClockRunner",
+      "name": "ClockRunner",
+      "description": "Clock divider (/2 /3 /4 /6 /8 /16) and multiplier (x2 x3 x4)",
+      "tags": [
+        "Clock modulator",
+        "Utility"
+      ]
+    },
+    {
+      "slug": "ChanceRunner",
+      "name": "ChanceRunner",
+      "description": "Probabilistic gate pass/fail plus sampled random CV",
+      "tags": [
+        "Utility",
+        "Random"
+      ]
+    },
+    {
+      "slug": "QuantRunner",
+      "name": "QuantRunner",
+      "description": "Scale quantizer: 8 scales, root, note lights, trig in/out",
+      "tags": [
+        "Quantizer",
+        "Utility"
+      ]
+    },
+    {
+      "slug": "TalkRunner",
+      "name": "TalkRunner",
+      "description": "Talkbox/vocoder: 10-band formant filter bank shapes carrier by mic",
+      "tags": [
+        "Effect",
+        "Vocoder"
+      ]
+    },
+    {
+      "slug": "MixRunner",
+      "name": "MixRunner",
+      "description": "4-channel utility mixer / attenuverter with mutes, sum + inverted out",
+      "tags": [
+        "Mixer",
+        "Utility"
+      ]
+    },
+    {
+      "slug": "SpectralRunner",
+      "name": "SpectralRunner",
+      "description": "Resizable FFT spectrum + waterfall display (drag right edge, 12-40HP)",
+      "tags": [
+        "Visual",
+        "Utility"
+      ]
+    }
+  ],
+  "name": "SquirrelSynths",
+  "slug": "SquirrelSynths",
+  "version": "2.3.0"
+}

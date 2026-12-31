@@ -5,7 +5,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-latest, windows-latest, macos-latest]
+        os: [ubuntu-latest, windows-latest]  # macos-latest disabled Dec 31 2026, re-add later
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v4
@@ -17,23 +17,13 @@ jobs:
           install: >-
             mingw-w64-x86_64-gcc
             mingw-w64-x86_64-make
-            jq
-            curl
             unzip
             zstd
             tar
-            zip
-      - name: Download Rack SDK (Unix)
-        if: runner.os != 'Windows'
+      - name: Download Rack SDK
         shell: bash
         run: |
-          curl -L -o sdk.zip https://vcvrack.com/downloads/Rack-SDK-2.6.6-${{ runner.os == 'macOS' && 'mac-x64' || 'lin-x64' }}.zip
-          unzip sdk.zip
-      - name: Download Rack SDK (Windows)
-        if: runner.os == 'Windows'
-        shell: msys2 {0}
-        run: |
-          curl -L -o sdk.zip https://vcvrack.com/downloads/Rack-SDK-2.6.6-win-x64.zip
+          curl -L -o sdk.zip https://vcvrack.com/downloads/Rack-SDK-2.6.6-${{ runner.os == 'Windows' && 'win-x64' || runner.os == 'macOS' && 'mac-x64' || 'lin-x64' }}.zip
           unzip sdk.zip
       - name: Build (Unix)
         if: runner.os != 'Windows'
@@ -45,5 +35,5 @@ jobs:
         run: RACK_DIR=$PWD/Rack-SDK mingw32-make dist
       - uses: actions/upload-artifact@v4
         with:
-          name: gaterunner-${{ matrix.os }}
+          name: squirrelsynths-${{ matrix.os }}
           path: dist/*.vcvplugin
