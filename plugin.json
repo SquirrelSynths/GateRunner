@@ -1,0 +1,1 @@
+{"slug":"SquirrelSynths","name":"SquirrelSynths","version":"2.0.0","license":"proprietary","brand":"SquirrelSynths","author":"SquirrelSynths","authorEmail":"cavesystemsconsulting@gmail.com","modules":[{"slug":"GateRunner","name":"GateRunner","description":"8-step gate sequencer with swing and probability","tags":["Sequencer","Clock modulator"]}]}
