@@ -3,19 +3,36 @@ on: [push, workflow_dispatch]
 jobs:
   build:
     strategy:
+      fail-fast: false
       matrix:
         os: [ubuntu-latest, windows-latest, macos-latest]
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v4
+      - name: Set up MSYS2 (Windows)
+        if: runner.os == 'Windows'
+        uses: msys2/setup-msys2@v2
+        with:
+          msystem: MINGW64
+          install: >-
+            mingw-w64-x86_64-gcc
+            mingw-w64-x86_64-make
+            unzip
+            zstd
+            tar
       - name: Download Rack SDK
         shell: bash
         run: |
           curl -L -o sdk.zip https://vcvrack.com/downloads/Rack-SDK-2.6.6-${{ runner.os == 'Windows' && 'win-x64' || runner.os == 'macOS' && 'mac-x64' || 'lin-x64' }}.zip
           unzip sdk.zip
-      - name: Build
+      - name: Build (Unix)
+        if: runner.os != 'Windows'
         shell: bash
         run: RACK_DIR=$PWD/Rack-SDK make dist
+      - name: Build (Windows)
+        if: runner.os == 'Windows'
+        shell: msys2 {0}
+        run: RACK_DIR=$PWD/Rack-SDK mingw32-make dist
       - uses: actions/upload-artifact@v4
         with:
           name: gaterunner-${{ matrix.os }}
