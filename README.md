@@ -79,7 +79,10 @@ blue with stars and moon, the sun sinking behind StutterRunner, a hill
 ridge at a shared height, and one fence running the whole width along
 the bottom — the squirrel leaping across the seams from the left-hand
 tree to its home tree at the far right, acorns dropped along the way.
-See `scene-preview.png`.
+See `scene-preview.png`. Per-module renders with knobs, jacks, switches and
+lights drawn at the real widget positions live in `renders/` (SVG + PNG);
+regenerate with `tools/make_renders.py`. The `res/` panels stay artwork and
+labels only, since Rack overlays the real controls.
 
 **ClockRunner -> GateRunner -> ChanceRunner -> QuantRunner ->
 ToneRunner -> SampleRunner -> StutterRunner -> LoopRunner ->
