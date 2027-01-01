@@ -114,3 +114,10 @@ default for exact continuity; 306HP total):
 **... -> SpectralRunner -> ChaosRunner -> AcornRunner -> FenceRunner ->
 PurrRunner -> BurrowRunner** — the fence runs on into deep night, home
 tree now at the BurrowRunner end.
+
+## Panel Designer (hardware panels)
+Bookmark: `~/workspace/your_files/panel-designer-bookmark.url` ->
+https://geosonichaze.github.io/panel-designer/ (GeoSonicHaze, free beta,
+no account, Chrome). Test GateRunner 14HP design spec + drill/outline
+files in `panel-designer-test/` — enter in the editor, run Check, print
+1:1 PDF, export its Gerber+Drill ZIP before ordering FR-4 panels.
