@@ -116,12 +116,22 @@ add("EQRunner", *[slider(30+i*13.7,168,i) for i in range(40)],
     jack(60,330), jack(115,330), switch(230,330), knob(330,330,K),
     jack(470,330,True), jack(525,330,True))
 # SpectralRunner (+ spectrum in display)
-bars = ""
+# Display window is x14 y56 w332 h205 (bottom y261); spectrum baseline y196.
+# Bar heights MUST be clamped so tops stay inside the window (low-freq bars
+# previously reached y~40, overflowing the top). Clip as a second guard.
+DISP_TOP, BASELINE = 56, 196
+MAX_BAR_H = BASELINE - (DISP_TOP + 8)  # 8px headroom inside window = 132
+bars = ('<defs><clipPath id="specdisp">'
+        '<rect x="15" y="57" width="330" height="203" rx="6"/></clipPath></defs>'
+        '<g clip-path="url(#specdisp)">')
 for i in range(56):
-    h = 26 + 130*abs(math.sin(i*0.32))*math.exp(-i/46) + 18*abs(math.sin(i*1.3))
+    # 0.84 scale keeps the natural contour under the cap; clamp is the guard.
+    h = 0.84 * (26 + 130*abs(math.sin(i*0.32))*math.exp(-i/46) + 18*abs(math.sin(i*1.3)))
+    h = min(h, MAX_BAR_H)
     x = 24 + i*5.6
-    bars += f'<rect x="{x:.1f}" y="{196-h:.1f}" width="3.6" height="{h:.1f}" fill="{ORANGE}" opacity="0.9"/>'
+    bars += f'<rect x="{x:.1f}" y="{BASELINE-h:.1f}" width="3.6" height="{h:.1f}" fill="{ORANGE}" opacity="0.9"/>'
     bars += f'<rect x="{x:.1f}" y="{202+ (i%5)*10}" width="3.6" height="7" fill="{GOLD}" opacity="{0.75-(i%5)*0.14:.2f}"/>'
+bars += '</g>'
 add("SpectralRunner", bars, jack(38,318), knob(92,318,K), switch(140,318),
     knob(268,318,S), jack(322,318,True))
 # Wild five

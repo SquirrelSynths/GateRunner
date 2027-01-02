@@ -128,6 +128,10 @@ struct SpectralDisplay : Widget {
         nvgStrokeColor(args.vg, nvgRGBA(0xff, 0x8c, 0x1a, 0x99));
         nvgStrokeWidth(args.vg, 1.f);
         nvgStroke(args.vg);
+        // Hard-clip everything below to the display window so spectrum /
+        // waterfall can never paint outside it (hot low-frequency content
+        // + display gain used to push the trace toward the top edge).
+        nvgScissor(args.vg, 1.f, 1.f, w - 2.f, h - 2.f);
 
         int mode = module ? (int)std::round(module->params[SpectralRunner::MODE_PARAM].getValue()) : 0;
         float specH = mode == 1 ? h : (mode == 2 ? 0.f : h * 0.55f);
@@ -156,7 +160,7 @@ struct SpectralDisplay : Widget {
             nvgText(args.vg, freqX(1000.f), 3.f, "1k", nullptr);
             nvgText(args.vg, freqX(10000.f), 3.f, "10k", nullptr);
         }
-        if (!module) return;
+        if (!module) { nvgResetScissor(args.vg); return; }
 
         if (specH > 0.f) {
             const float* mag = module->magDb[module->front.load()];
@@ -169,7 +173,10 @@ struct SpectralDisplay : Widget {
                 int b = clamp((int)(f / sr * SpectralRunner::FFT_SIZE),
                               1, SpectralRunner::BINS - 1);
                 float db = clamp(mag[b], -90.f, 0.f);
-                float y = specH - (db + 90.f) / 90.f * (specH - 12.f);
+                // 12px headroom at top; clamp y inside the spectrum area
+                // regardless of gain so peaks cap instead of overflowing.
+                float y = clamp(specH - (db + 90.f) / 90.f * (specH - 12.f),
+                                12.f, specH);
                 nvgLineTo(args.vg, px / (float)cols * w, y);
             }
             nvgLineTo(args.vg, w, specH);
@@ -197,12 +204,16 @@ struct SpectralDisplay : Widget {
                     int G = (int)(16 + 170 * std::pow(t, 2.6f));
                     int B = (int)(40 * (1.f - t) + 8 * t);
                     nvgBeginPath(args.vg);
-                    nvgRect(args.vg, c * cellW, wfY + r * cellH, cellW + 0.6f, cellH + 0.6f);
+                    // +0.6 overlap avoids seams, but never past the window edge.
+                    nvgRect(args.vg, c * cellW, wfY + r * cellH,
+                            std::min(cellW + 0.6f, w - c * cellW),
+                            std::min(cellH + 0.6f, h - (wfY + r * cellH)));
                     nvgFillColor(args.vg, nvgRGB(R, G, B));
                     nvgFill(args.vg);
                 }
             }
         }
+        nvgResetScissor(args.vg);
     }
 };
 
